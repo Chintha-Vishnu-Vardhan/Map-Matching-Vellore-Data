@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_120e49f9e0723dbe364c11f25cedf0ff {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.10.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/iso8601-js-period@0.2.1/iso8601.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-timedimension@1.1.1/dist/leaflet.timedimension.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/8.4/styles/default.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-timedimension@1.1.1/dist/leaflet.timedimension.control.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_120e49f9e0723dbe364c11f25cedf0ff" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_120e49f9e0723dbe364c11f25cedf0ff = L.map(
+                "map_120e49f9e0723dbe364c11f25cedf0ff",
+                {
+                    center: [12.9652068151187, 79.13737328484451],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 18,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b2ccbbf6ca041682e4cdc1a70d887343 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b2ccbbf6ca041682e4cdc1a70d887343.addTo(map_120e49f9e0723dbe364c11f25cedf0ff);
+        
+    
+            var marker_63aa478f191f8bd771198c1a83cd35c1 = L.marker(
+                [12.960245706015066, 79.13717384134323],
+                {
+}
+            ).addTo(map_120e49f9e0723dbe364c11f25cedf0ff);
+        
+    
+            var icon_480ed3abc4886d743559e691d6e4a011 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d64ce33c58cf49f9ae09ee905472656 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_64835deaf35fe7a7a4e329998d1496a2 = $(`<div id="html_64835deaf35fe7a7a4e329998d1496a2" style="width: 100.0%; height: 100.0%;">Start: 2025-07-17 13:17:16</div>`)[0];
+                popup_4d64ce33c58cf49f9ae09ee905472656.setContent(html_64835deaf35fe7a7a4e329998d1496a2);
+            
+        
+
+        marker_63aa478f191f8bd771198c1a83cd35c1.bindPopup(popup_4d64ce33c58cf49f9ae09ee905472656)
+        ;
+
+        
+    
+    
+                marker_63aa478f191f8bd771198c1a83cd35c1.setIcon(icon_480ed3abc4886d743559e691d6e4a011);
+            
+    
+            var marker_8f8fcc77d5ce0f47977a220143daa091 = L.marker(
+                [12.960126805978527, 79.13731705643764],
+                {
+}
+            ).addTo(map_120e49f9e0723dbe364c11f25cedf0ff);
+        
+    
+            var icon_3be61b4fa3ecb341d3f353831c6b85b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0e7d8a9aeb23c5b8c7d7c188868876b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74ce8067787a04da354b0ab4d29c8ac4 = $(`<div id="html_74ce8067787a04da354b0ab4d29c8ac4" style="width: 100.0%; height: 100.0%;">End: 2025-07-17 13:19:00</div>`)[0];
+                popup_d0e7d8a9aeb23c5b8c7d7c188868876b.setContent(html_74ce8067787a04da354b0ab4d29c8ac4);
+            
+        
+
+        marker_8f8fcc77d5ce0f47977a220143daa091.bindPopup(popup_d0e7d8a9aeb23c5b8c7d7c188868876b)
+        ;
+
+        
+    
+    
+                marker_8f8fcc77d5ce0f47977a220143daa091.setIcon(icon_3be61b4fa3ecb341d3f353831c6b85b7);
+            
+    
+            L.Control.TimeDimensionCustom = L.Control.TimeDimension.extend({
+                _getDisplayDateFormat: function(date){
+                    var newdate = new moment(date);
+                    console.log(newdate)
+                    return newdate.format("HH:mm:ss");
+                }
+            });
+            map_120e49f9e0723dbe364c11f25cedf0ff.timeDimension = L.timeDimension(
+                {
+                    period: "PT1S",
+                }
+            );
+            var timeDimensionControl = new L.Control.TimeDimensionCustom(
+                {
+  "position": "bottomleft",
+  "minSpeed": 0.1,
+  "maxSpeed": 2,
+  "autoPlay": true,
+  "loopButton": true,
+  "timeSliderDragUpdate": true,
+  "speedSlider": true,
+  "playerOptions": {
+  "transitionTime": 200,
+  "loop": false,
+  "startOver": true,
+},
+}
+            );
+            map_120e49f9e0723dbe364c11f25cedf0ff.addControl(this.timeDimensionControl);
+
+            var geoJsonLayer = L.geoJson({"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13717384134323, 12.960245706015066]}, "properties": {"time": "2025-07-17T13:17:16", "popup": "Time: 2025-07-17 13:17:16", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13717383731623, 12.960245319801798]}, "properties": {"time": "2025-07-17T13:17:17", "popup": "Time: 2025-07-17 13:17:17", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13717383287404, 12.960244893769714]}, "properties": {"time": "2025-07-17T13:17:18", "popup": "Time: 2025-07-17 13:17:18", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13717380092744, 12.960241829901545]}, "properties": {"time": "2025-07-17T13:17:19", "popup": "Time: 2025-07-17 13:17:19", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13717398765365, 12.96025973805858]}, "properties": {"time": "2025-07-17T13:17:20", "popup": "Time: 2025-07-17 13:17:20", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1371757422249, 12.960428012620698]}, "properties": {"time": "2025-07-17T13:17:21", "popup": "Time: 2025-07-17 13:17:21", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13718038470665, 12.96068740321397]}, "properties": {"time": "2025-07-17T13:17:22", "popup": "Time: 2025-07-17 13:17:22", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13718219124992, 12.96094967484632]}, "properties": {"time": "2025-07-17T13:17:23", "popup": "Time: 2025-07-17 13:17:23", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13718544630437, 12.96121614737212]}, "properties": {"time": "2025-07-17T13:17:24", "popup": "Time: 2025-07-17 13:17:24", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13719095569526, 12.96152835026586]}, "properties": {"time": "2025-07-17T13:17:25", "popup": "Time: 2025-07-17 13:17:25", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13719535262294, 12.961883753763392]}, "properties": {"time": "2025-07-17T13:17:26", "popup": "Time: 2025-07-17 13:17:26", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13719732020647, 12.962232555722876]}, "properties": {"time": "2025-07-17T13:17:27", "popup": "Time: 2025-07-17 13:17:27", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13720109697307, 12.962563460346916]}, "properties": {"time": "2025-07-17T13:17:28", "popup": "Time: 2025-07-17 13:17:28", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13720243188556, 12.96292007687206]}, "properties": {"time": "2025-07-17T13:17:29", "popup": "Time: 2025-07-17 13:17:29", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13720307459128, 12.963280098058537]}, "properties": {"time": "2025-07-17T13:17:30", "popup": "Time: 2025-07-17 13:17:30", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1372062715042, 12.963629002907858]}, "properties": {"time": "2025-07-17T13:17:31", "popup": "Time: 2025-07-17 13:17:31", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13721003551693, 12.96399835169819]}, "properties": {"time": "2025-07-17T13:17:32", "popup": "Time: 2025-07-17 13:17:32", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13721167836421, 12.964382702625045]}, "properties": {"time": "2025-07-17T13:17:33", "popup": "Time: 2025-07-17 13:17:33", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13721479591716, 12.964741580568608]}, "properties": {"time": "2025-07-17T13:17:34", "popup": "Time: 2025-07-17 13:17:34", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13722060295538, 12.9651065514696]}, "properties": {"time": "2025-07-17T13:17:35", "popup": "Time: 2025-07-17 13:17:35", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13722649431323, 12.96548875549503]}, "properties": {"time": "2025-07-17T13:17:36", "popup": "Time: 2025-07-17 13:17:36", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13722974085223, 12.965769610756016]}, "properties": {"time": "2025-07-17T13:17:37", "popup": "Time: 2025-07-17 13:17:37", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1372320799995, 12.96600289462287]}, "properties": {"time": "2025-07-17T13:17:38", "popup": "Time: 2025-07-17 13:17:38", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13723700063248, 12.966427753479437]}, "properties": {"time": "2025-07-17T13:17:39", "popup": "Time: 2025-07-17 13:17:39", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13723710827715, 12.966698400509856]}, "properties": {"time": "2025-07-17T13:17:40", "popup": "Time: 2025-07-17 13:17:40", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1372464311186, 12.9669467253402]}, "properties": {"time": "2025-07-17T13:17:41", "popup": "Time: 2025-07-17 13:17:41", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1372464701939, 12.96727065753226]}, "properties": {"time": "2025-07-17T13:17:42", "popup": "Time: 2025-07-17 13:17:42", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13724651514231, 12.967604643256555]}, "properties": {"time": "2025-07-17T13:17:43", "popup": "Time: 2025-07-17 13:17:43", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13724568480758, 12.967947300284743]}, "properties": {"time": "2025-07-17T13:17:44", "popup": "Time: 2025-07-17 13:17:44", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13724767488985, 12.968264055581228]}, "properties": {"time": "2025-07-17T13:17:45", "popup": "Time: 2025-07-17 13:17:45", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13724418992659, 12.96851420511517]}, "properties": {"time": "2025-07-17T13:17:46", "popup": "Time: 2025-07-17 13:17:46", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.137305801113, 12.968516508033856]}, "properties": {"time": "2025-07-17T13:17:47", "popup": "Time: 2025-07-17 13:17:47", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737324088834, 12.96843729470731]}, "properties": {"time": "2025-07-17T13:17:48", "popup": "Time: 2025-07-17 13:17:48", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737631576102, 12.96820070706876]}, "properties": {"time": "2025-07-17T13:17:49", "popup": "Time: 2025-07-17 13:17:49", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738185603872, 12.967868788316157]}, "properties": {"time": "2025-07-17T13:17:50", "popup": "Time: 2025-07-17 13:17:50", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738319543644, 12.96754939993428]}, "properties": {"time": "2025-07-17T13:17:51", "popup": "Time: 2025-07-17 13:17:51", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738234922911, 12.967295794689568]}, "properties": {"time": "2025-07-17T13:17:52", "popup": "Time: 2025-07-17 13:17:52", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738104986905, 12.967143624446257]}, "properties": {"time": "2025-07-17T13:17:53", "popup": "Time: 2025-07-17 13:17:53", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738080340863, 12.967121951835288]}, "properties": {"time": "2025-07-17T13:17:54", "popup": "Time: 2025-07-17 13:17:54", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1373807456053, 12.967116868874609]}, "properties": {"time": "2025-07-17T13:17:55", "popup": "Time: 2025-07-17 13:17:55", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738080378175, 12.967121984645352]}, "properties": {"time": "2025-07-17T13:17:56", "popup": "Time: 2025-07-17 13:17:56", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738081034292, 12.967122561603682]}, "properties": {"time": "2025-07-17T13:17:57", "popup": "Time: 2025-07-17 13:17:57", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738083880664, 12.967125064573764]}, "properties": {"time": "2025-07-17T13:17:58", "popup": "Time: 2025-07-17 13:17:58", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1373807796548, 12.967119863033153]}, "properties": {"time": "2025-07-17T13:17:59", "popup": "Time: 2025-07-17 13:17:59", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738040852631, 12.967087227715504]}, "properties": {"time": "2025-07-17T13:18:00", "popup": "Time: 2025-07-17 13:18:00", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738046625511, 12.967092304114182]}, "properties": {"time": "2025-07-17T13:18:01", "popup": "Time: 2025-07-17 13:18:01", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738047061678, 12.967092687659417]}, "properties": {"time": "2025-07-17T13:18:02", "popup": "Time: 2025-07-17 13:18:02", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738045008755, 12.96709088241494]}, "properties": {"time": "2025-07-17T13:18:03", "popup": "Time: 2025-07-17 13:18:03", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738039663338, 12.967086181905794]}, "properties": {"time": "2025-07-17T13:18:04", "popup": "Time: 2025-07-17 13:18:04", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738039657119, 12.967086176437448]}, "properties": {"time": "2025-07-17T13:18:05", "popup": "Time: 2025-07-17 13:18:05", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738037591757, 12.967084360256306]}, "properties": {"time": "2025-07-17T13:18:06", "popup": "Time: 2025-07-17 13:18:06", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738037034422, 12.967083870161488]}, "properties": {"time": "2025-07-17T13:18:07", "popup": "Time: 2025-07-17 13:18:07", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13738021999129, 12.967070648836089]}, "properties": {"time": "2025-07-17T13:18:08", "popup": "Time: 2025-07-17 13:18:08", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737904134878, 12.966967004849367]}, "properties": {"time": "2025-07-17T13:18:09", "popup": "Time: 2025-07-17 13:18:09", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737861128546, 12.966872852101634]}, "properties": {"time": "2025-07-17T13:18:10", "popup": "Time: 2025-07-17 13:18:10", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737842862335, 12.96680605389648]}, "properties": {"time": "2025-07-17T13:18:11", "popup": "Time: 2025-07-17 13:18:11", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737834114026, 12.966774062279812]}, "properties": {"time": "2025-07-17T13:18:12", "popup": "Time: 2025-07-17 13:18:12", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737830562845, 12.966761076050146]}, "properties": {"time": "2025-07-17T13:18:13", "popup": "Time: 2025-07-17 13:18:13", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737827010503, 12.966748085612313]}, "properties": {"time": "2025-07-17T13:18:14", "popup": "Time: 2025-07-17 13:18:14", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737813279174, 12.966697872296052]}, "properties": {"time": "2025-07-17T13:18:15", "popup": "Time: 2025-07-17 13:18:15", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737811143884, 12.96669006392451]}, "properties": {"time": "2025-07-17T13:18:16", "popup": "Time: 2025-07-17 13:18:16", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737812522852, 12.96669510656117]}, "properties": {"time": "2025-07-17T13:18:17", "popup": "Time: 2025-07-17 13:18:17", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737792988995, 12.966684934988026]}, "properties": {"time": "2025-07-17T13:18:18", "popup": "Time: 2025-07-17 13:18:18", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737786971188, 12.966683234897948]}, "properties": {"time": "2025-07-17T13:18:19", "popup": "Time: 2025-07-17 13:18:19", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737785758552, 12.966682892316424]}, "properties": {"time": "2025-07-17T13:18:20", "popup": "Time: 2025-07-17 13:18:20", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1373775000248, 12.966672790871252]}, "properties": {"time": "2025-07-17T13:18:21", "popup": "Time: 2025-07-17 13:18:21", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737695986966, 12.966657530954665]}, "properties": {"time": "2025-07-17T13:18:22", "popup": "Time: 2025-07-17 13:18:22", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737678654365, 12.966652634324124]}, "properties": {"time": "2025-07-17T13:18:23", "popup": "Time: 2025-07-17 13:18:23", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737603308925, 12.966631348496373]}, "properties": {"time": "2025-07-17T13:18:24", "popup": "Time: 2025-07-17 13:18:24", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737449807869, 12.966587982950143]}, "properties": {"time": "2025-07-17T13:18:25", "popup": "Time: 2025-07-17 13:18:25", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1373722360736, 12.966524079125238]}, "properties": {"time": "2025-07-17T13:18:26", "popup": "Time: 2025-07-17 13:18:26", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737040102262, 12.966472237189938]}, "properties": {"time": "2025-07-17T13:18:27", "popup": "Time: 2025-07-17 13:18:27", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737053792664, 12.966237691314596]}, "properties": {"time": "2025-07-17T13:18:28", "popup": "Time: 2025-07-17 13:18:28", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1373845390875, 12.96623256730775]}, "properties": {"time": "2025-07-17T13:18:29", "popup": "Time: 2025-07-17 13:18:29", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13755756955382, 12.96621476156523]}, "properties": {"time": "2025-07-17T13:18:30", "popup": "Time: 2025-07-17 13:18:30", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1376555706616, 12.96622781043938]}, "properties": {"time": "2025-07-17T13:18:31", "popup": "Time: 2025-07-17 13:18:31", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1378101656321, 12.96632122474842]}, "properties": {"time": "2025-07-17T13:18:32", "popup": "Time: 2025-07-17 13:18:32", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13793780237872, 12.966452824392068]}, "properties": {"time": "2025-07-17T13:18:33", "popup": "Time: 2025-07-17 13:18:33", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1382583667876, 12.9665941827076]}, "properties": {"time": "2025-07-17T13:18:34", "popup": "Time: 2025-07-17 13:18:34", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.1382583667876, 12.9665941827076]}, "properties": {"time": "2025-07-17T13:18:35", "popup": "Time: 2025-07-17 13:18:35", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13820434361605, 12.966544207548]}, "properties": {"time": "2025-07-17T13:18:36", "popup": "Time: 2025-07-17 13:18:36", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13803528747162, 12.966388346409618]}, "properties": {"time": "2025-07-17T13:18:37", "popup": "Time: 2025-07-17 13:18:37", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13785557290838, 12.966225305588098]}, "properties": {"time": "2025-07-17T13:18:38", "popup": "Time: 2025-07-17 13:18:38", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13765507539262, 12.966044172227672]}, "properties": {"time": "2025-07-17T13:18:39", "popup": "Time: 2025-07-17 13:18:39", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13750553403386, 12.96588706300485]}, "properties": {"time": "2025-07-17T13:18:40", "popup": "Time: 2025-07-17 13:18:40", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13739338313113, 12.965750773294497]}, "properties": {"time": "2025-07-17T13:18:41", "popup": "Time: 2025-07-17 13:18:41", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13737690494231, 12.96570616629935]}, "properties": {"time": "2025-07-17T13:18:42", "popup": "Time: 2025-07-17 13:18:42", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13735651071248, 12.965535975124128]}, "properties": {"time": "2025-07-17T13:18:43", "popup": "Time: 2025-07-17 13:18:43", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13735491620967, 12.965239284581404]}, "properties": {"time": "2025-07-17T13:18:44", "popup": "Time: 2025-07-17 13:18:44", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13735063951053, 12.96489128227611]}, "properties": {"time": "2025-07-17T13:18:45", "popup": "Time: 2025-07-17 13:18:45", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13734423317236, 12.964536061464218]}, "properties": {"time": "2025-07-17T13:18:46", "popup": "Time: 2025-07-17 13:18:46", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13734550096457, 12.96417667731218]}, "properties": {"time": "2025-07-17T13:18:47", "popup": "Time: 2025-07-17 13:18:47", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13734211189896, 12.963780508991766]}, "properties": {"time": "2025-07-17T13:18:48", "popup": "Time: 2025-07-17 13:18:48", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13733969238945, 12.963452133912124]}, "properties": {"time": "2025-07-17T13:18:49", "popup": "Time: 2025-07-17 13:18:49", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13733792655681, 12.963088397609864]}, "properties": {"time": "2025-07-17T13:18:50", "popup": "Time: 2025-07-17 13:18:50", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13733658575336, 12.962720766028548]}, "properties": {"time": "2025-07-17T13:18:51", "popup": "Time: 2025-07-17 13:18:51", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13733225530619, 12.962330287667791]}, "properties": {"time": "2025-07-17T13:18:52", "popup": "Time: 2025-07-17 13:18:52", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13733047890202, 12.961940787692592]}, "properties": {"time": "2025-07-17T13:18:53", "popup": "Time: 2025-07-17 13:18:53", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13732075085784, 12.961533647800984]}, "properties": {"time": "2025-07-17T13:18:54", "popup": "Time: 2025-07-17 13:18:54", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731987320503, 12.96121038780052]}, "properties": {"time": "2025-07-17T13:18:55", "popup": "Time: 2025-07-17 13:18:55", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731744631252, 12.960947623642587]}, "properties": {"time": "2025-07-17T13:18:56", "popup": "Time: 2025-07-17 13:18:56", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731151079737, 12.96068413842271]}, "properties": {"time": "2025-07-17T13:18:57", "popup": "Time: 2025-07-17 13:18:57", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731931214095, 12.96042611124912]}, "properties": {"time": "2025-07-17T13:18:58", "popup": "Time: 2025-07-17 13:18:58", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731743188895, 12.960176623532613]}, "properties": {"time": "2025-07-17T13:18:59", "popup": "Time: 2025-07-17 13:18:59", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [79.13731705643764, 12.960126805978527]}, "properties": {"time": "2025-07-17T13:19:00", "popup": "Time: 2025-07-17 13:19:00", "style": {"color": "blue"}, "icon": "circle", "iconstyle": {"fillColor": "orange", "fillOpacity": 1, "stroke": "true", "radius": 8}}}]}, {
+                    pointToLayer: function (feature, latLng) {
+                        if (feature.properties.icon == 'marker') {
+                            if(feature.properties.iconstyle){
+                                return new L.Marker(latLng, {
+                                    icon: L.icon(feature.properties.iconstyle)});
+                            }
+                            //else
+                            return new L.Marker(latLng);
+                        }
+                        if (feature.properties.icon == 'circle') {
+                            if (feature.properties.iconstyle) {
+                                return new L.circleMarker(latLng, feature.properties.iconstyle)
+                                };
+                            //else
+                            return new L.circleMarker(latLng);
+                        }
+                        //else
+
+                        return new L.Marker(latLng);
+                    },
+                    style: function (feature) {
+                        return feature.properties.style;
+                    },
+                    onEachFeature: function(feature, layer) {
+                        if (feature.properties.popup) {
+                        layer.bindPopup(feature.properties.popup);
+                        }
+                        if (feature.properties.tooltip) {
+                        layer.bindTooltip(feature.properties.tooltip);
+                        }
+                    }
+                })
+
+            var timestamped_geo_json_e4d7d1c477c04bf73f11f4621bb89361 = L.timeDimension.layer.geoJson(
+                geoJsonLayer,
+                {
+                    updateTimeDimension: true,
+                    addlastPoint: true,
+                    duration: undefined,
+                }
+            ).addTo(map_120e49f9e0723dbe364c11f25cedf0ff);
+        
+</script>
+</html>
