@@ -59,7 +59,7 @@ Once the basemap is ready, noisy GPS data from standard vehicle trackers can be 
 * It looks at both the **Distance** to the road and the **Heading Agreement** (does the car's direction match the road's bearing?).
 * **Weighting:** Defaults to 60% Distance and 40% Heading.
 
-### 3) HMM (The "Commercial-Grade" Choice) ⭐
+### 3) HMM (The "Commercial-Grade" Choice)
 
 `3)MM_HMM_For_DGPS.ipynb` is the most robust algorithm. Instead of matching point-by-point, it treats the entire trip as a sequence in a **Hidden Markov Model**.
 
